@@ -150,8 +150,8 @@ mdbw <- function(est,
 
   # Calculate 95% confidence intervals
 
-  boot.lcl2 <- NA
-  boot.ucl2 <- NA
+  boot.lcl <- NA
+  boot.ucl <- NA
   mdbw_sim <- c()
 
   if (!any(is.na(se)) & !is.null(se) &

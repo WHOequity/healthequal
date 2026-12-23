@@ -139,7 +139,7 @@ mdbu <- function(est,
   # Calculate 95% confidence intervals
 
   boot.lcl <- NA
-  boot.lcl <- NA
+  boot.ucl <- NA
   mdbu_sim <- c()
 
   if (!any(is.na(se)) & !is.null(se) &
